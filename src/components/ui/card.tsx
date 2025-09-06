@@ -1,0 +1,14 @@
+
+import React from 'react'
+export const Card: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({className='', ...props}) => (
+  <div className={`bg-white/80 rounded-2xl shadow-lg ${className}`} {...props} />
+)
+export const CardHeader: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({className='', ...props}) => (
+  <div className={`px-6 py-4 border-b ${className}`} {...props} />
+)
+export const CardTitle: React.FC<React.HTMLAttributes<HTMLHeadingElement>> = ({className='', ...props}) => (
+  <h3 className={`text-lg font-semibold ${className}`} {...props} />
+)
+export const CardContent: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({className='', ...props}) => (
+  <div className={`px-6 py-4 ${className}`} {...props} />
+)
